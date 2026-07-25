@@ -679,6 +679,10 @@ h1, h2, h3 {
   display: flex; flex-direction: column; justify-content: center; gap: 26px;
 }
 .tiktok-pair { display: flex; gap: 12px; justify-content: center; }
+/* let grid/flex children shrink instead of forcing the section wider than the screen */
+.offduty-grid > .offduty-cell { min-width: 0; }
+.content-cell, .content-copy, .tiktok-pair { min-width: 0; }
+.content-copy p { overflow-wrap: break-word; }
 .tiktok {
   width: 150px; height: 278px;
   object-fit: cover; object-position: center;
@@ -781,7 +785,7 @@ h1, h2, h3 {
     grid-template-columns: 1fr;
     grid-template-areas: "content" "cooking" "riding" "diving" "skiing";
   }
-  .tiktok { width: 44vw; height: 80vw; max-width: 200px; max-height: 360px; }
+  .tiktok { width: 35vw; height: 62vw; max-width: 150px; max-height: 266px; }
 }
 
 /* ============================================================
