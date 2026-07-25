@@ -576,6 +576,8 @@ h1, h2, h3 {
   width: 8px; height: 8px; border-radius: 50%; background: var(--copper);
 }
 .case-text .link-underline { display: inline-block; margin-top: 28px; }
+.case-links { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; margin-top: 28px; }
+.case-links .link-underline { margin-top: 0; }
 
 .case-media { display: flex; flex-direction: column; gap: 20px; }
 .media-slot {
@@ -696,6 +698,8 @@ h1, h2, h3 {
   border-bottom: 1px solid var(--copper); padding-bottom: 2px;
 }
 .tiktok-handle:hover { color: var(--amber); border-color: var(--amber); }
+.social-handles { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; margin-top: 14px; }
+.social-handles .tiktok-handle { margin-top: 0; }
 .offduty-cell h3 { font-size: 22px; margin-top: 14px; line-height: 1.2; color: var(--copper); }
 .offduty-cell p { margin-top: 12px; font-size: 14px; line-height: 1.5; color: var(--copper); opacity: 0.75; }
 
