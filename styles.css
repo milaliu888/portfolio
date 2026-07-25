@@ -746,7 +746,9 @@ h1, h2, h3 {
   :root { --gutter: 24px; }
   .side-tab { display: none; }
   .hero { grid-template-columns: 1fr; min-height: auto; }
+  .hero-left { padding: 44px var(--gutter) 40px; gap: 32px; }
   .hero-right { min-height: 420px; padding: 8px 24px 32px; }
+  .case-grid { gap: 36px; }
   .hero-sub .oneline { white-space: normal; }
   .hero-letterform { font-size: 220px; }
   .about-grid { grid-template-columns: 1fr; }
@@ -772,6 +774,9 @@ h1, h2, h3 {
 }
 
 @media (max-width: 520px) {
+  .hero-left { padding: 32px var(--gutter) 32px; gap: 26px; }
+  .hero-headline { white-space: normal; font-size: clamp(26px, 8vw, 42px); }
+  .sec-head { margin-bottom: 30px; }
   .offduty-grid {
     grid-template-columns: 1fr;
     grid-template-areas: "content" "cooking" "riding" "diving" "skiing";
