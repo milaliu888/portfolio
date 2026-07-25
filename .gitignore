@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Editor / tooling
+.claude/
+
+# Raw source material (not part of the published site)
+_source/
+
+# Local dev helper
+serve*.py
