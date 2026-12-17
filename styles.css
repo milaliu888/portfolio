@@ -651,7 +651,7 @@ h1, h2, h3 {
 
 /* ---------- off duty ---------- */
 .offduty { background: var(--bone); color: var(--copper); }
-.offduty-inner { max-width: var(--max); margin: 0 auto; padding: var(--section-pad) var(--gutter); }
+.offduty-inner { width: 100%; max-width: var(--max); margin: 0 auto; padding: var(--section-pad) var(--gutter); }
 .offduty-head {
   display: flex; align-items: baseline; justify-content: space-between;
   margin-bottom: 48px; flex-wrap: wrap; gap: 16px;
@@ -663,8 +663,7 @@ h1, h2, h3 {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   grid-template-areas:
-    "content content cooking riding"
-    "content content diving  skiing";
+    "cooking riding diving skiing";
   gap: 16px;
 }
 .content-cell { grid-area: content; }
@@ -771,7 +770,6 @@ h1, h2, h3 {
   .offduty-grid {
     grid-template-columns: 1fr 1fr;
     grid-template-areas:
-      "content content"
       "cooking riding"
       "diving  skiing";
   }
@@ -788,7 +786,7 @@ h1, h2, h3 {
   .sec-head { margin-bottom: 30px; }
   .offduty-grid {
     grid-template-columns: 1fr;
-    grid-template-areas: "content" "cooking" "riding" "diving" "skiing";
+    grid-template-areas: "cooking" "riding" "diving" "skiing";
   }
   .tiktok { width: 35vw; height: 62vw; max-width: 150px; max-height: 266px; }
 }
